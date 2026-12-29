@@ -16,7 +16,7 @@ Extensions that run code on your machine need each compiler or interpreter insta
 
 ## Get started
 
-1. Get a free API key: sign in with Google or GitHub at [api.onlinecompiler.io/compilers/api-keys](https://api.onlinecompiler.io/compilers/api-keys/). Your first key is made for you; copy it.
+1. Get a free API key: sign in with Google or GitHub at [api.onlinecompiler.io/compilers/api-keys](https://api.onlinecompiler.io/compilers/api-keys/?utm_source=vscode). Your first key is made for you; copy it.
 2. In VS Code, run **OnlineCompiler: Set API Key** from the Command Palette (`Ctrl+Shift+P`) and paste the key. Or run a file straight away: the first run asks for a key, with **Get a free key** and **Enter key** buttons.
 3. Open a file, such as `main.py`, and press `Ctrl+Alt+R` (`Cmd+Alt+R` on macOS) or click the run button in the editor title bar.
 
@@ -80,20 +80,27 @@ Run **OnlineCompiler: Choose Language** to pick another compiler for the current
 | --- | --- | --- |
 | Python 3.14 | `python-3.14` | `.py` `.pyw` |
 | Python 3.14 (pandas 2) | `python-3.14-pandas2` | Choose Language |
+| Python 3.15 | `python-3.15` | Choose Language |
 | SQL (DuckDB 1.5) | `duckdb-1.5` | Choose Language |
+| SQL (DuckDB 2.0) | `duckdb-2.0` | Choose Language |
 | C (gcc 15) | `gcc-15` | `.c` |
 | C++ (g++ 15) | `g++-15` | `.cpp` `.cc` `.cxx` `.c++` |
 | C++20 (g++ 15) | `g++-15-cpp20` | Choose Language |
+| C++23 (g++ 15) | `g++-15-cpp23` | Choose Language |
 | Java 25 | `openjdk-25` | `.java` |
 | C# (.NET 10) | `dotnet-csharp-10` | `.cs` |
 | F# (.NET 10) | `dotnet-fsharp-10` | `.fs` `.fsx` |
 | PHP 8.5 | `php-8.5` | `.php` |
+| PHP 8.6 | `php-8.6` | Choose Language |
 | Ruby 4.0 | `ruby-4.0` | `.rb` |
 | Haskell 9.12 | `haskell-9.12` | `.hs` |
 | Go 1.26 | `go-1.26` | `.go` |
+| Go 1.27 | `go-1.27` | Choose Language |
 | Rust 1.93 | `rust-1.93` | `.rs` |
+| Rust 1.100 | `rust-1.100` | Choose Language |
 | TypeScript (Deno) | `typescript-deno` | `.ts` |
 | JavaScript (Node.js 24) | `nodejs-24` | `.js` `.mjs` `.cjs` |
+| JavaScript (Node.js 26) | `nodejs-26` | Choose Language |
 | SQL (SQLite 3) | `sqlite-3` | `.sql` |
 | Bash 5.2 | `bash-5.2` | `.sh` `.bash` |
 | Fortran (gfortran 15) | `gfortran-15` | `.f90` `.f95` `.f03` `.f08` |
@@ -142,7 +149,7 @@ The [compilers page](https://onlinecompiler.io/docs/compilers) has each one's co
 
 - [OnlineCompiler.io](https://onlinecompiler.io)
 - [API documentation](https://onlinecompiler.io/docs)
-- [API keys](https://api.onlinecompiler.io/compilers/api-keys/)
+- [API keys](https://api.onlinecompiler.io/compilers/api-keys/?utm_source=vscode)
 - [Pricing](https://onlinecompiler.io/pricing)
 - [Report a problem](https://github.com/onlinecompiler-io/onlinecompiler-vscode/issues)
 

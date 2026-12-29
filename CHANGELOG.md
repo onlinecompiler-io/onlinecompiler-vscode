@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.0
+
+- Seven more versions under **OnlineCompiler: Choose Language**: Python 3.15, JavaScript (Node.js 26), Go 1.27, PHP 8.6, Rust 1.100, SQL (DuckDB 2.0) and C++23. Files still run with the same version as before unless you pick another.
+
 ## 0.1.1
 
 - The API keys link the extension opens says it came from the extension, so OnlineCompiler.io can count sign-ups from VS Code.

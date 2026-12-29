@@ -112,9 +112,16 @@ describe('extensionOf', () => {
 });
 
 describe('the compiler list', () => {
-	it('has 48 compilers with unique ids and no test packs', () => {
+	it('keeps the default version when a language has a newer one', () => {
+		for (const id of ['python-3.15', 'nodejs-26', 'go-1.27', 'php-8.6', 'rust-1.100', 'duckdb-2.0', 'g++-15-cpp23']) {
+			assert.ok(compilerById(id), id);
+			assert.deepEqual([compilerById(id)?.extensions, compilerById(id)?.languageIds], [[], []]);
+		}
+	});
+
+	it('has 55 compilers with unique ids and no test packs', () => {
 		const ids = COMPILERS.map((c) => c.id);
-		assert.equal(ids.length, 48);
+		assert.equal(ids.length, 55);
 		assert.equal(new Set(ids).size, ids.length);
 		assert.ok(ids.every((id) => !id.endsWith('-tests')));
 	});
